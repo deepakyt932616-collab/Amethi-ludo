@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amethi Ludo</title>
+<style>
+body {
+  background: #101b35;
+  color: white;
+  text-align: center;
+  font-family: Arial;
+  padding: 30px 10px;
+}
+h1 { color: #ffcc00; }
+button {
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 22px;
+  border-radius: 10px;
+}
+#dice {
+  font-size: 75px;
+  margin: 25px;
+}
+</style>
+</head>
+<body>
+
+<h1>🎲 Amethi Ludo 🎲</h1>
+<h2>आपका स्वागत है!</h2>
+<p>अपना पासा फेंकिए और खेल शुरू कीजिए।</p>
+
+<div id="dice">🎲</div>
+
+<button onclick="rollDice()">पासा फेंको</button>
+
+<script>
+function rollDice() {
+  let number = Math.floor(Math.random() * 6) + 1;
+  document.getElementById("dice").innerText = number;
+}
+</script>
+
+</body>
+</html>
